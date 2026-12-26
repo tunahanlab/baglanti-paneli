@@ -86,6 +86,11 @@ Yayında en son isteyeceğin şey ekrana düşen bir bildirim ya da cızırdayan
 ### 🎛️ Sana uyan arayüz
 Pencereyi istediğin boya getir, kartlar kendiliğinden dizilir. WARP'ı saate bağla, `Ctrl + Shift + F8` ile oyundan çıkmadan aç kapat.
 
+### 🖱️ Paneli açmadan yönet
+Saatin yanındaki simgeye sağ tıkla. WARP'ı aç kapat, nerede kullanılacağını seç, uygulama ekle, virüs taraması başlat, mikrofonunu sustur. WARP açıkken simge renkli, kapalıyken gri.
+
+<p align="center"><img src="gorsel/menu.png" width="262" alt="Saat yanındaki menü"></p>
+
 <details><summary><b>Araçlar ve Sistem sekmeleri</b>: hız testi, haftalık özet, interneti kim kullanıyor, RAM ve işlemci</summary>
 
 ![Araçlar sekmesi](gorsel/araclar.png)
