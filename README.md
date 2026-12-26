@@ -118,6 +118,21 @@ Bir daha indirmen gerekmez: yeni sürüm çıkınca panel haber verir, **Güncel
 Söz veremeyiz, kimse veremez: ping, internet sağlayıcına ve oyunun sunucusuna bağlı. Panel senin için hangi yolun daha iyi olduğunu ölçer, yükselince sunucuyu yeniler ve sorunun nerede olduğunu gösterir.
 </details>
 
+<details><summary><b>GoodbyeDPI gibi araçlardan farkı ne?</b></summary>
+
+Yöntemleri farklı. GoodbyeDPI açık kaynaklı, tek işe odaklı bir araçtır: ağ paketlerini kendi bilgisayarında düzenler, trafiği bir tünelden geçirmez. Bağlantı Paneli ise Cloudflare'ın WARP uygulamasını yönetir, trafiğin Cloudflare'a kadar şifreli gider.
+
+| | GoodbyeDPI | Bağlantı Paneli |
+|---|---|---|
+| Yöntem | Paketleri bilgisayarda düzenler | WARP ile şifreli tünel |
+| Arayüz | Komut satırı | Düğmeli pencere |
+| Uygulama açılınca kendiliğinden bağlanma | Yok | Var |
+| Canlı ping ve sorun bulma | Yok | Var |
+| Güvenlik, ses, yayın modu | Yok | Var |
+
+Yalnızca küçük, tek işlik bir araç arıyorsan o da iyi bir seçenek. İkisini aynı anda çalıştırma, birbirini etkileyebilir.
+</details>
+
 <details><summary><b>Windows ya da antivirüs uyarı verdi, ne yapayım?</b></summary>
 
 Dosyanın ücretli imza sertifikası yok, bu yüzden uyarı çıkabilir. Yalnızca bu sayfadan indir ve sürüm notundaki SHA-256 ile karşılaştır. Emin değilsen kurma. Antivirüsünü kapatma.
