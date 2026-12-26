@@ -1,10 +1,18 @@
+<h1 align="center">Bağlantı Paneli</h1>
+
+<p align="center">Windows için WARP, Discord, Roblox, ping, güvenlik ve ses paneli.</p>
+
+<p align="center">
+  <a href="https://github.com/tunahanlab/baglanti-paneli/releases/latest/download/BaglantiPaneli-Kurulum.exe"><img src="gorsel/indir.svg" width="440" alt="Windows için ücretsiz indir"></a>
+</p>
+
+<p align="center">
+  Windows 10 ve 11, 64 bit · <a href="#kurulum">Nasıl kurulur?</a> · <a href="#neler-yapar">Neler yapar?</a> · <a href="https://github.com/tunahanlab/baglanti-paneli/releases">Tüm sürümler</a>
+</p>
+
 ![Bağlantı Paneli](tanitim.png)
 
-# Bağlantı Paneli
-
-Windows için WARP, Discord, Roblox, ping, güvenlik ve ses paneli.
-
-## [Son sürümü indir](https://github.com/tunahanlab/baglanti-paneli/releases/latest/download/BaglantiPaneli-Kurulum.exe)
+## Kurulum
 
 1. İndirdiğin `BaglantiPaneli-Kurulum.exe` dosyasını aç.
 2. WARP kurulu değilse panel kurmayı teklif eder.
