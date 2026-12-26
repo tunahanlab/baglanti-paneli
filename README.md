@@ -36,6 +36,7 @@
 - **En iyi yolu bulur:** oyunun için WARP mı, kendi internetin mi daha hızlı, ölçer ve geçirir
 - **Tek düğmeyle WARP:** indirir, kurar, bağlar
 - **Sunucular:** Discord, Roblox, Riot ve Steam çalışıyor mu, tek bakışta
+- **Bir kez ayarla:** bilgisayarı açınca ayarların uygulanır, WARP son bıraktığın gibi gelir
 
 ![Panel sekmesi](gorsel/panel.png)
 
@@ -60,6 +61,7 @@ Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e
 - **Hazır sesler:** Stüdyo, Baslı, Radyo, Sahne ve dahası, 8 bantlı ekolayzır
 - **Kaliteli kulaklık sesi:** bas ve tizi zevkine göre ayarla, kısık sesi yükselt
 - **Otomatik kurulum:** konuştuğun mikrofonu kendisi bulur
+- **Yeni kulaklığı tanır:** taktığın an haber verir, tek onayla ayarların onda da çalışır
 
 Bunların bir kısmı için ücretsiz VB-CABLE ve Equalizer APO gerekir. Panel önce sorar, sonra kendisi kurar.
 
