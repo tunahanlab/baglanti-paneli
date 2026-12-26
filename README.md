@@ -54,6 +54,9 @@ Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e
 ### 🛡️ Güvenlik
 - **Virüs taraması:** Microsoft Defender ile hızlı, dosya ya da klasör
 - **11 koruma tek ekranda:** kapalı olanı gösterir, ayarına götürür
+- **Mikrofonunu kim dinliyor?** O an açık tutan programları gösterir
+- **Windows ile açılanlar:** imzası olmayanı işaretler, istemediğini kapatırsın
+- **USB takılınca tara:** flash belleği kendiliğinden denetler
 - **Şüpheli link kontrolü:** linki açmadan denetler, taklit adları yakalar
 - **Reklam ve zararlı site engeli:** bütün bilgisayarda, istersen Chrome ve Edge'de de
 
