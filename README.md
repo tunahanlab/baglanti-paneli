@@ -35,6 +35,7 @@
 - **Canlı ping:** ortalama, oynama, kayıp ve son 24 saatteki yükselmeler
 - **En iyi yolu bulur:** oyunun için WARP mı, kendi internetin mi daha hızlı, ölçer ve geçirir
 - **Tek düğmeyle WARP:** indirir, arkada kurar, bağlar. Kurulum penceresiyle uğraşmazsın
+- **Videolar WARP'a takılmaz:** YouTube, Twitch ve Netflix kendiliğinden kendi internetinden açılır
 - **Roblox kendi yolunu bulur:** WARP tıkanırsa sonraki oyun kendi internetinden açılır, ayar gerekmez
 - **Sunucular:** Discord, Roblox, Riot ve Steam çalışıyor mu, tek bakışta
 - **Bir kez ayarla:** bilgisayarı açınca WARP kendiliğinden bağlanır, ayarların uygulanır
@@ -42,7 +43,7 @@
 ![Panel sekmesi](gorsel/panel.png)
 
 ### 🎯 WARP nerede kullanılsın? Sen seç
-- **Her şeyde:** WARP hep bağlı kalır, bütün bilgisayar ondan geçer
+- **Her şeyde:** WARP hep bağlı kalır, bütün bilgisayar ondan geçer. Tıkanırsa videolar kendi internetine alınır
 - **Yalnızca seçtiklerimde:** Discord, Roblox ya da seçtiğin uygulama açılınca bağlanır, hiçbiri açık değilken kendi internetindesin
 
 Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e bas, yanından seç, bitti. Uygulama açılınca WARP ona göre açılır ya da kesilir, kapanınca eski haline döner.

@@ -13,6 +13,7 @@ BİLGİSAYARINDA OKUDUKLARI (dışarı gönderilmez)
 - Araçlar sekmesi açıkken, ya da indirme uyarısı açıksa oyun sırasında programların adı ve kullandığı internet miktarı; hangi adrese bağlandıkları kaydedilmez
 - Sistem sekmesi açıkken programların adı, bellek ve işlemci kullanımı, Bluetooth kulaklığın adı ve pili, kaydedilmez
 - Mikrofon: yalnızca Dinle'ye basınca "Sesimi düzelt"e basınca ya da "Bağlantı Mikrofon" açıkken açılır. Ses kulaklığına verilir, kaydedilmez ve gönderilmez
+- Mikrofonu o an açık olan programların ve Windows ile açılan programların adları, kaydedilmez
 - Microsoft Defender'ın durumu: koruma açık mı, liste ve son tarama tarihi
 - Defender'ın engelleme ve tarama kayıtları: uyarı ve geçmiş göstermek için
 
@@ -41,6 +42,7 @@ Durum ve ping ölçmek için aşağıdakilere bağlanır. Bu adresler, girdiğin
 - auth.riotgames.com
 - api.steampowered.com
 - Bağlantı kontrolünde: Cloudflare'ın adres servisi. Yalnızca site adı sorulur, linkin tamamı gönderilmez
+- youtube.com, twitch.tv, netflix.com ve cloudflare.com: video siteleri kendi internetinden açılıyor mu diye ayar yapılınca bir kez denenir
 - Hız testinde: speed.cloudflare.com
 - Yüklüyse oyunların giriş sunucuları: Epic, Mojang, PUBG, Rockstar, Activision, EA, Blizzard, Ubisoft, Brawlhalla, HoYoverse ve Wargaming sunucuları.
   Kurulu olmayan oyunların simgesi bir kez kendi sitesinden indirilir ve "logolar" klasöründe saklanır
@@ -58,6 +60,7 @@ WARP HAKKINDA
 WARP, Cloudflare'ın hizmetidir. Açıkken internet trafiğin Cloudflare üzerinden geçer ve
 Cloudflare'ın kendi gizlilik kuralları geçerli olur:
 https://www.cloudflare.com/application/privacypolicy/
+YouTube, Twitch ve Netflix WARP'ın dışından, kendi internetinden açılır. "Her şeyde" seçiliyse yalnızca WARP tıkanınca.
 
 
 EKRAN PAYLAŞIMI
