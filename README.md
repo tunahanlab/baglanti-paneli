@@ -35,7 +35,7 @@
 - **Canlı ping:** ortalama, oynama, kayıp ve son 24 saatteki yükselmeler
 - **En iyi yolu bulur:** oyunun için WARP mı, kendi internetin mi daha hızlı, ölçer ve geçirir
 - **Tek düğmeyle WARP:** indirir, arkada kurar, bağlar. Kurulum penceresiyle uğraşmazsın
-- **Roblox'ta WARP'ı atla:** giriş WARP'tan yapılır, oyun kendi internetinden gider
+- **Roblox kendi yolunu bulur:** WARP tıkanırsa sonraki oyun kendi internetinden açılır, ayar gerekmez
 - **Sunucular:** Discord, Roblox, Riot ve Steam çalışıyor mu, tek bakışta
 - **Bir kez ayarla:** bilgisayarı açınca WARP kendiliğinden bağlanır, ayarların uygulanır
 
