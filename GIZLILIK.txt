@@ -37,7 +37,7 @@ Durum ve ping ölçmek için aşağıdakilere bağlanır. Bu adresler, girdiğin
 - discord.com ve discordstatus.com
 - cloudflare-dns.com ve dns.google: Discord ve Roblox'un güncel adresini sormak için
 - roblox.com ve Roblox sunucuları
-- github.com: panel açılınca yeni sürüm var mı diye bakmak ve onaylarsan indirmek için. Bilgisayarın hakkında bir şey gönderilmez
+- github.com: panel açılınca ve üç saatte bir yeni sürüm var mı diye bakmak ve onaylarsan indirmek için. Bilgisayarın hakkında bir şey gönderilmez
 - auth.riotgames.com
 - api.steampowered.com
 - Bağlantı kontrolünde: Cloudflare'ın adres servisi. Yalnızca site adı sorulur, linkin tamamı gönderilmez
