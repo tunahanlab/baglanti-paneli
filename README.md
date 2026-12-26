@@ -12,7 +12,7 @@
 </p>
 
 <p align="center">
-  Windows 10 ve 11, 64 bit · <a href="#kurulum">Nasıl kurulur?</a> · <a href="#neler-yapar">Neler yapar?</a> · <a href="#sık-sorulanlar">Sık sorulanlar</a> · <a href="https://github.com/tunahanlab/baglanti-paneli/releases">Tüm sürümler</a>
+  Windows 10 ve 11, 64 bit · <a href="#kurulum">Nasıl kurulur?</a> · <a href="#neler-yapar">Neler yapar?</a> · <a href="#beş-ayrı-araç-yerine-tek-panel">Farkı ne?</a> · <a href="#sık-sorulanlar">Sık sorulanlar</a> · <a href="https://github.com/tunahanlab/baglanti-paneli/releases">Tüm sürümler</a>
 </p>
 
 ![Bağlantı Paneli](tanitim.png)
@@ -26,6 +26,7 @@
 | WARP'ı her seferinde elle açıp kapatmak | Anahtarını bir kez aç: Discord ya da Roblox açılınca WARP kendiliğinden bağlanır |
 | Bir uygulama WARP'la, öbürü onsuz iyi | Uygulama başına **WARP** ya da **Kendi internetim** seçersin |
 | "Mikrofonun cızırdıyor" diyorlar | Cızırtıyı ve dip sesi temizler. Discord, Zoom ve oyunlar temiz sesini duyar |
+| Yayındayken ekrana bildirim düşüyor | OBS açılınca yayın modu kendisi açılır, panelin bildirimleri ve oyun bilgilerin gizlenir |
 | Her yerde reklam | Bilinen reklam ve takip adreslerini bütün bilgisayarda engeller |
 
 ## Neler yapar
@@ -64,14 +65,36 @@ Bunların bir kısmı için ücretsiz VB-CABLE ve Equalizer APO gerekir. Panel �
 
 ![Ses sekmesi](gorsel/ses.png)
 
+### 🎥 Yayıncılar ve OBS
+Yayında en son isteyeceğin şey ekrana düşen bir bildirim ya da cızırdayan bir mikrofon.
+
+- **Yayın modu:** Otomatik sekmesinde "OBS açılınca yayın modu"nu bir kez aç, sonrası kendiliğinden. OBS ya da Streamlabs açılınca devreye girer, panelin bildirimlerini susturur, program ve oyun bilgilerini gizler. OBS kapanınca o da kapanır
+- **Ping göstergesi:** sahnene eklenen küçük canlı pencere. OBS'te **Pencere Yakalama** ile seç, istediğin köşeye koy
+- **Temiz mikrofon:** Ses sekmesinden kur, OBS'te ses kaynağı olarak **Bağlantı Mikrofon**'u seç, izleyicilerin ayarlı ve temizlenmiş sesini duysun
+- **IP adresin görünmez:** panel hiçbir ekranında IP adresi ya da konum göstermez
+
+![Yayıncılar için](gorsel/yayin.png)
+
+> Yayın modu yalnızca panelin bildirimlerini susturur. Discord ve Windows bildirimleri için Windows'un "Rahatsız etme" modunu da aç.
+
 ### 🎛️ Sana uyan arayüz
-Pencereyi istediğin boya getir, kartlar kendiliğinden dizilir. WARP'ı saate bağla, yayın açınca bildirimleri gizle, `Ctrl + Shift + F8` ile oyundan çıkmadan aç kapat.
+Pencereyi istediğin boya getir, kartlar kendiliğinden dizilir. WARP'ı saate bağla, `Ctrl + Shift + F8` ile oyundan çıkmadan aç kapat.
 
 <details><summary><b>Araçlar ve Sistem sekmeleri</b>: hız testi, haftalık özet, interneti kim kullanıyor, RAM ve işlemci</summary>
 
 ![Araçlar sekmesi](gorsel/araclar.png)
 ![Sistem sekmesi](gorsel/sistem.png)
 </details>
+
+## Beş ayrı araç yerine tek panel
+
+Discord bağlantısı için bir program, ping için başka biri, mikrofon için bir üçüncüsü... Tek iş yapan araçlar işini iyi yapıyor olabilir. Panelin farkı hepsini bir araya getirmesi:
+
+- **Ne zaman bağlanacağına sen karar verirsin:** uygulamaya, oyuna ya da saate göre
+- **Bir şey çalışmayınca tahmin ettirmez:** sorunun nerede olduğunu söyler
+- **Araya bizim sunucumuz girmez:** bağlantıyı Cloudflare'ın kendi WARP uygulaması kurar
+- **Güncel kalır:** yeni sürümü kendisi bulur, sana sorar
+- **Bağlantıdan fazlası:** güvenlik, ses, reklam engelleme ve yayın aynı yerde
 
 ## Kurulum
 
