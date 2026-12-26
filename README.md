@@ -36,6 +36,7 @@
 - **En iyi yolu bulur:** oyunun için WARP mı, kendi internetin mi daha hızlı, ölçer ve geçirir
 - **Tek düğmeyle WARP:** indirir, arkada kurar, bağlar. Kurulum penceresiyle uğraşmazsın
 - **Gezinirken sessiz:** tarayıcı öndeyken panel arkadaki yoklamalarını durdurur
+- **Discord güçlü ekran kartında:** iki ekran kartın varsa yayınları güçlü olan çözer, siyah kalan yayınlarda dene
 - **Siteler donmasın:** açarsan siteler kendi internetinden açılır, WARP'ta yalnızca Discord ve Roblox kalır. Tarayıcın, görüşmen ve oyunun kapanınca uygulanır, siteler açılmazsa kendini geri alır
 - **Videolar WARP'a takılmaz:** YouTube, Twitch ve Netflix kendiliğinden kendi internetinden açılır
 - **Roblox kendi yolunu bulur:** WARP tıkanırsa sonraki oyun kendi internetinden açılır, ayar gerekmez
