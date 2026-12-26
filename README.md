@@ -36,7 +36,7 @@
 - **En iyi yolu bulur:** oyunun için WARP mı, kendi internetin mi daha hızlı, ölçer ve geçirir
 - **Tek düğmeyle WARP:** indirir, kurar, bağlar
 - **Sunucular:** Discord, Roblox, Riot ve Steam çalışıyor mu, tek bakışta
-- **Bir kez ayarla:** bilgisayarı açınca ayarların uygulanır, WARP son bıraktığın gibi gelir
+- **Bir kez ayarla:** bilgisayarı açınca WARP kendiliğinden bağlanır, ayarların uygulanır
 
 ![Panel sekmesi](gorsel/panel.png)
 
@@ -111,7 +111,7 @@ Bir daha indirmen gerekmez: yeni sürüm çıkınca panel haber verir, **Güncel
 - **Verini toplamaz.** Hangi adrese neden bağlandığı tek tek yazılı: [GIZLILIK.txt](GIZLILIK.txt)
 - **Yönetici izni istemeden kurulur.** İzin yalnızca gereken özelliği açarken, nedeni yazılarak sorulur.
 - **Güncellemeler imzalı.** İmzası tutmayan dosya kurulmaz.
-- **Tek tıkla kalkar.** Araçlar sekmesinde "Uygulamayı kaldır".
+- **İz bırakmadan kalkar.** Araçlar sekmesinde "Uygulamayı kaldır". WARP'ı ve ses sürücülerini de siler, kalmasını istediğini sen seçersin.
 
 ## Sık sorulanlar
 
