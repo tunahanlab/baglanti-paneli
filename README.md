@@ -54,9 +54,10 @@ Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e
 ![Güvenlik sekmesi](gorsel/guvenlik.png)
 
 ### 🎙️ Ses
-- **Temiz mikrofon:** cızırtı, uğultu ve dip ses azaltma
+- **Ayarlanabilir mikrofon:** seviye, kazanç, bas, netlik ve tiz, hepsi elinde
+- **Temiz ses:** cızırtı, uğultu ve dip ses azaltma
 - **Hazır sesler:** Stüdyo, Baslı, Radyo, Sahne ve dahası, 8 bantlı ekolayzır
-- **Güçlü kulaklık:** %400'e kadar ses, bas ve tiz
+- **Kaliteli kulaklık sesi:** bas ve tizi zevkine göre ayarla, kısık sesi yükselt
 - **Otomatik kurulum:** konuştuğun mikrofonu kendisi bulur
 
 Bunların bir kısmı için ücretsiz VB-CABLE ve Equalizer APO gerekir. Panel önce sorar, sonra kendisi kurar.
