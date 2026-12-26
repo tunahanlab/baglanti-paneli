@@ -1,0 +1,64 @@
+BAĞLANTI PANELİ, GİZLİLİK
+
+Panel verini toplamaz ve yapan kişiye ya da başka birine göndermez.
+Hesap, reklam, takip ya da kullanım istatistiği yoktur.
+
+
+BİLGİSAYARINDA OKUDUKLARI (dışarı gönderilmez)
+- Açık programların adları ve yerleri: Discord, Roblox, tarayıcı, OBS ya da bir oyun açık mı anlamak için
+- Kurulu Steam, Epic ve Xbox oyunlarının adları
+- LoL maç kayıtları: ping, kayıp, süre ve maç sunucusu
+- Roblox kayıtları: bağlı olduğun oyun sunucusu
+- Ağ kartının durumu ve hızı
+- Araçlar sekmesi açıkken, ya da indirme uyarısı açıksa oyun sırasında programların adı ve kullandığı internet miktarı; hangi adrese bağlandıkları kaydedilmez
+- Sistem sekmesi açıkken programların adı, bellek ve işlemci kullanımı, Bluetooth kulaklığın adı ve pili, kaydedilmez
+- Mikrofon: yalnızca Dinle'ye basınca "Sesimi düzelt"e basınca ya da "Bağlantı Mikrofon" açıkken açılır. Ses kulaklığına verilir, kaydedilmez ve gönderilmez
+- Microsoft Defender'ın durumu: koruma açık mı, liste ve son tarama tarihi
+- Defender'ın engelleme ve tarama kayıtları: uyarı ve geçmiş göstermek için
+
+
+BİLGİSAYARINDA SAKLADIKLARI
+- ayar.json: düğmelerin durumu ve WARP'la açılması için seçtiğin uygulamaların adı
+- gecmis.csv: dakikalık ping ve kopma kaydı, 7 gün saklanır, kapatabilirsin
+- kullanim-kaydi.json: yalnızca "Kullanımı kaydet" açıksa. Program adı, günlük miktar ve son kullanım saati,
+  30 gün saklanır. Girdiğin siteler kaydedilmez
+- oyun-ping.csv: "Geçmişi kaydet" açıksa yüklü oyunların sunucularına yarım saatte bir ping, 31 gün
+- kurulum.txt: WARP kurulurken ya da silinirken geçen adımlar ve hata kodu
+- hata.txt: panel hata verirse nedeni (yalnızca hata olursa oluşur)
+- C:\Program Files\BaglantiPaneli\veri\gunluk.txt: Roblox sunucu değişiklikleri
+- C:\Program Files\BaglantiPaneli\veri\kullanim.json ve kullanim-toplam.json: programların internet kullanımı.
+  Bilgisayardaki öbür normal hesaplar bu klasörü okuyamaz
+- hosts dosyası: yalnızca Discord, Roblox düzeltmesini ya da reklam engelleyiciyi açarsan, işaretli satırlar
+
+
+İNTERNETTE BAĞLANDIKLARI
+Durum ve ping ölçmek için aşağıdakilere bağlanır. Bu adresler, girdiğin her site gibi IP adresini görür.
+- Cloudflare (1.1.1.1, 1.0.0.1, cloudflare.com) ve Google (8.8.8.8): ping ve internet kontrolü
+- discord.com ve discordstatus.com
+- cloudflare-dns.com ve dns.google: Discord ve Roblox'un güncel adresini sormak için
+- roblox.com ve Roblox sunucuları
+- github.com: panel açılınca yeni sürüm var mı diye bakmak ve onaylarsan indirmek için. Bilgisayarın hakkında bir şey gönderilmez
+- auth.riotgames.com
+- api.steampowered.com
+- Bağlantı kontrolünde: Cloudflare'ın adres servisi. Yalnızca site adı sorulur, linkin tamamı gönderilmez
+- Hız testinde: speed.cloudflare.com
+- Yüklüyse oyunların giriş sunucuları: Epic, Mojang, PUBG, Rockstar, Activision, EA, Blizzard, Ubisoft, Brawlhalla, HoYoverse ve Wargaming sunucuları.
+  Kurulu olmayan oyunların simgesi bir kez kendi sitesinden indirilir ve "logolar" klasöründe saklanır
+- Ses sürücülerini kurmayı seçersen: download.vb-audio.com ve sourceforge.net
+- WARP'ı kurarken: Microsoft winget ve Cloudflare'ın indirme sunucusu
+
+
+GÜVENLİK TARAMASI
+Taramayı Microsoft Defender yapar. Panel dosyalarını okumaz ve bir yere göndermez.
+Zararlı site engeli açıkken ziyaret ettiğin adresleri Windows kontrol eder, panel değil.
+Defender, Windows Güvenliği ayarlarına göre şüpheli örnekleri Microsoft'a gönderebilir.
+
+
+WARP HAKKINDA
+WARP, Cloudflare'ın hizmetidir. Açıkken internet trafiğin Cloudflare üzerinden geçer ve
+Cloudflare'ın kendi gizlilik kuralları geçerli olur:
+https://www.cloudflare.com/application/privacypolicy/
+
+
+EKRAN PAYLAŞIMI
+Panel ekranda IP adresi ya da konum göstermez.
