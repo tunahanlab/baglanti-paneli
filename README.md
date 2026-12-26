@@ -98,6 +98,13 @@ Saatin yanındaki simgeye sağ tıkla. WARP'ı aç kapat, nerede kullanılacağ�
 
 <p align="center"><img src="gorsel/menu.png" width="262" alt="Saat yanındaki menü"></p>
 
+### ✨ Dock: Windows çubuğunun yerine
+Kapalı gelir, **Sistem** sekmesinden açarsın. Windows 11'de çalışır.
+- **Altta büyüyen simgeler:** **+** ile program ekler, sağ tıkla çıkarırsın
+- **Sağ üstte küçük simgeler:** programların kendi menüsü, WARP, ping, pil ve saat
+- **Yolundan çekilir:** pencereler ekranın tamamını kullanır, tam ekran oyunda kaybolur
+- **Kapatınca eski haline döner:** Windows'un dosyalarına dokunmaz, çubuğunu yalnızca gizler
+
 <details><summary><b>Araçlar ve Sistem sekmeleri</b>: hız testi, haftalık özet, interneti kim kullanıyor, RAM ve işlemci</summary>
 
 ![Araçlar sekmesi](gorsel/araclar.png)

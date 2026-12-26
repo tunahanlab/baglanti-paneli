@@ -14,6 +14,7 @@ BİLGİSAYARINDA OKUDUKLARI (dışarı gönderilmez)
 - Sistem sekmesi açıkken programların adı, bellek ve işlemci kullanımı, Bluetooth kulaklığın adı ve pili, kaydedilmez
 - Mikrofon: yalnızca Dinle'ye basınca "Sesimi düzelt"e basınca ya da "Bağlantı Mikrofon" açıkken açılır. Ses kulaklığına verilir, kaydedilmez ve gönderilmez
 - Mikrofonu o an açık olan programların ve Windows ile açılan programların adları, kaydedilmez
+- Dock açıksa: açık pencerelerin programları, saatin yanındaki simgeler ve sağ tıkladığın simgenin menü satırları
 - Microsoft Defender'ın durumu: koruma açık mı, liste ve son tarama tarihi
 - Defender'ın engelleme ve tarama kayıtları: uyarı ve geçmiş göstermek için
 
