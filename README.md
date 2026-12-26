@@ -1,51 +1,118 @@
 <h1 align="center">Bağlantı Paneli</h1>
 
-<p align="center">Windows için WARP, Discord, Roblox, ping, güvenlik ve ses paneli.</p>
+<h3 align="center">Yüksek pinge savaş aç.</h3>
+
+<p align="center">
+  Discord, Roblox, oyunların, güvenliğin ve sesin tek panelde.<br>
+  <b>Ücretsiz.</b> Hesap yok, reklam yok, takip yok.
+</p>
 
 <p align="center">
   <a href="https://github.com/tunahanlab/baglanti-paneli/releases/latest/download/BaglantiPaneli-Kurulum.exe"><img src="gorsel/indir.svg" width="440" alt="Windows için ücretsiz indir"></a>
 </p>
 
 <p align="center">
-  Windows 10 ve 11, 64 bit · <a href="#kurulum">Nasıl kurulur?</a> · <a href="#neler-yapar">Neler yapar?</a> · <a href="https://github.com/tunahanlab/baglanti-paneli/releases">Tüm sürümler</a>
+  Windows 10 ve 11, 64 bit · <a href="#kurulum">Nasıl kurulur?</a> · <a href="#neler-yapar">Neler yapar?</a> · <a href="#sık-sorulanlar">Sık sorulanlar</a> · <a href="https://github.com/tunahanlab/baglanti-paneli/releases">Tüm sürümler</a>
 </p>
 
 ![Bağlantı Paneli](tanitim.png)
 
-## Kurulum
+## Tanıdık geldi mi?
 
-1. İndirdiğin `BaglantiPaneli-Kurulum.exe` dosyasını aç.
-2. WARP kurulu değilse panel kurmayı teklif eder.
-3. Ses sürücüsü kurarsan bilgisayarını yeniden başlat, yoksa ses ayarları düzgün çalışmaz.
-
-Yeni sürüm çıkınca panel haber verir, **Güncelle** deyince kendini yeniler. Güncellemeler imzalıdır, imzası tutmayan dosya kurulmaz.
+| Derdin | Panel ne yapar |
+|---|---|
+| Oyunun ortasında ping fırlıyor | Pingi canlı izler. Yüksek kalırsa WARP sunucusunu yeniler, oyundayken bağlantını kesmemek için bekler |
+| "Sorun bende mi, internette mi?" | **Sorunu bul**'a bas: modem mi, internet mi, WARP mı, Discord mu, söyler |
+| WARP'ı her seferinde elle açıp kapatmak | Anahtarını bir kez aç: Discord ya da Roblox açılınca WARP kendiliğinden bağlanır |
+| Bir uygulama WARP'la, öbürü onsuz iyi | Uygulama başına **WARP** ya da **Kendi internetim** seçersin |
+| "Mikrofonun cızırdıyor" diyorlar | Cızırtıyı ve dip sesi temizler. Discord, Zoom ve oyunlar temiz sesini duyar |
+| Her yerde reklam | Bilinen reklam ve takip adreslerini bütün bilgisayarda engeller |
 
 ## Neler yapar
 
-### Bağlantı
-WARP'ı kurar; Discord, Roblox, tarayıcı ya da seçtiğin uygulama açılınca bağlar. Pingi canlı gösterir, bağlantı sorununun nerede olduğunu bulur.
+### ⚡ Ping ve bağlantı
+- **Canlı ping:** ortalama, oynama, kayıp ve son 24 saatteki yükselmeler
+- **En iyi yolu bulur:** oyunun için WARP mı, kendi internetin mi daha hızlı, ölçer ve geçirir
+- **Tek düğmeyle WARP:** indirir, kurar, bağlar
+- **Sunucular:** Discord, Roblox, Riot ve Steam çalışıyor mu, tek bakışta
 
 ![Panel sekmesi](gorsel/panel.png)
 
-### Güvenlik
-Microsoft Defender ile tarama başlatır, 11 korumanın durumunu gösterir, zararlı siteleri ve bilinen reklam adreslerini engeller, şüpheli linki açmadan denetler.
+### 🎯 Yeni: her uygulamaya ayrı ayar
+Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e bas, yanından seç, bitti. Uygulama açılınca WARP ona göre açılır ya da kesilir, kapanınca eski haline döner.
+
+> WARP bütün bilgisayarı kapsar. "Kendi internetim" seçtiğin uygulama açıkken öbür programlar da WARP'sız kalır.
+
+![Otomatik sekmesi](gorsel/otomatik.png)
+
+### 🛡️ Güvenlik
+- **Virüs taraması:** Microsoft Defender ile hızlı, dosya ya da klasör
+- **11 koruma tek ekranda:** kapalı olanı gösterir, ayarına götürür
+- **Şüpheli link kontrolü:** linki açmadan denetler, taklit adları yakalar
+- **Reklam ve zararlı site engeli:** bütün bilgisayarda, istersen Chrome ve Edge'de de
 
 ![Güvenlik sekmesi](gorsel/guvenlik.png)
 
-### Ses
-Mikrofondaki cızırtıyı ve dip sesi azaltır, hazır vokaller sunar. Ayarlı ses Discord, Zoom, Teams, OBS ve oyunlara gider. Kulaklık sesini yükseltir. Bunun için panelin sorarak kurduğu ücretsiz VB-CABLE ve Equalizer APO gerekir.
+### 🎙️ Ses
+- **Temiz mikrofon:** cızırtı, uğultu ve dip ses azaltma
+- **Hazır sesler:** Stüdyo, Baslı, Radyo, Sahne ve dahası, 8 bantlı ekolayzır
+- **Güçlü kulaklık:** %400'e kadar ses, bas ve tiz
+- **Otomatik kurulum:** konuştuğun mikrofonu kendisi bulur
+
+Bunların bir kısmı için ücretsiz VB-CABLE ve Equalizer APO gerekir. Panel önce sorar, sonra kendisi kurar.
 
 ![Ses sekmesi](gorsel/ses.png)
 
-<details><summary>Diğer sekmeler: Araçlar, Otomatik, Sistem</summary>
+### 🎛️ Sana uyan arayüz
+Pencereyi istediğin boya getir, kartlar kendiliğinden dizilir. WARP'ı saate bağla, yayın açınca bildirimleri gizle, `Ctrl + Shift + F8` ile oyundan çıkmadan aç kapat.
+
+<details><summary><b>Araçlar ve Sistem sekmeleri</b>: hız testi, haftalık özet, interneti kim kullanıyor, RAM ve işlemci</summary>
 
 ![Araçlar sekmesi](gorsel/araclar.png)
-![Otomatik sekmesi](gorsel/otomatik.png)
 ![Sistem sekmesi](gorsel/sistem.png)
 </details>
 
-## Bilmen gerekenler
-- Dosya imza sertifikalı değil, Windows ya da antivirüs uyarı gösterebilir. Yalnızca bu sayfadan indir ve sürüm notundaki SHA-256 ile karşılaştır. Antivirüsünü kapatma.
-- Windows 10 ve 11, 64 bit.
-- Verini toplamaz: [GIZLILIK.txt](GIZLILIK.txt)
-- Cloudflare, Discord, Roblox ya da başka bir şirketin resmî ürünü değildir. Adlar ve logolar sahiplerine aittir.
+## Kurulum
+
+1. [BaglantiPaneli-Kurulum.exe](https://github.com/tunahanlab/baglanti-paneli/releases/latest/download/BaglantiPaneli-Kurulum.exe) dosyasını indir ve aç.
+2. WARP kurulu değilse panel kurmayı teklif eder.
+3. Ses sürücüsü kurarsan bilgisayarını yeniden başlat, yoksa ses ayarları düzgün çalışmaz.
+
+Bir daha indirmen gerekmez: yeni sürüm çıkınca panel haber verir, **Güncelle** dersin, biter.
+
+## Neden güvenebilirsin?
+
+- **Verini toplamaz.** Hangi adrese neden bağlandığı tek tek yazılı: [GIZLILIK.txt](GIZLILIK.txt)
+- **Yönetici izni istemeden kurulur.** İzin yalnızca gereken özelliği açarken, nedeni yazılarak sorulur.
+- **Güncellemeler imzalı.** İmzası tutmayan dosya kurulmaz.
+- **Tek tıkla kalkar.** Araçlar sekmesinde "Uygulamayı kaldır".
+
+## Sık sorulanlar
+
+<details><summary><b>Pingim kesin düşer mi?</b></summary>
+
+Söz veremeyiz, kimse veremez: ping, internet sağlayıcına ve oyunun sunucusuna bağlı. Panel senin için hangi yolun daha iyi olduğunu ölçer, yükselince sunucuyu yeniler ve sorunun nerede olduğunu gösterir.
+</details>
+
+<details><summary><b>Windows ya da antivirüs uyarı verdi, ne yapayım?</b></summary>
+
+Dosyanın ücretli imza sertifikası yok, bu yüzden uyarı çıkabilir. Yalnızca bu sayfadan indir ve sürüm notundaki SHA-256 ile karşılaştır. Emin değilsen kurma. Antivirüsünü kapatma.
+</details>
+
+<details><summary><b>Discord ya da Roblox şifremi ister mi?</b></summary>
+
+Hayır. Panel hiçbir hesabının şifresini istemez. İsteyen bir kopya görürsen sahtedir.
+</details>
+
+<details><summary><b>Bilgisayarımı yavaşlatır mı?</b></summary>
+
+Test bilgisayarımızda arka planda işlemcinin yaklaşık %0,1'ini ve 45 MB bellek kullandı. Senin bilgisayarında farklı olabilir.
+</details>
+
+---
+
+<p align="center">
+  <a href="https://github.com/tunahanlab/baglanti-paneli/releases/latest/download/BaglantiPaneli-Kurulum.exe"><img src="gorsel/indir.svg" width="360" alt="Windows için ücretsiz indir"></a>
+</p>
+
+<p align="center"><sub>Cloudflare, Discord, Roblox ya da başka bir şirketin resmî ürünü değildir. Adlar ve logolar sahiplerine aittir.</sub></p>
