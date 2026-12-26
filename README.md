@@ -51,7 +51,7 @@
 
 Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e bas, yanından seç, bitti. Uygulama açılınca WARP ona göre açılır ya da kesilir, kapanınca eski haline döner.
 
-> WARP bütün bilgisayarı kapsar. "Kendi internetim" seçtiğin uygulama açıkken öbür programlar da WARP'sız kalır.
+> WARP bütün bilgisayarı kapsar, tek bir uygulamayı ayıramaz. Discord ya da bir oyun açıkken kopma olmasın diye WARP kesilmez, "Kendi internetim" seçtiğin uygulama da o sırada WARP'tan gider.
 
 ![Otomatik sekmesi](gorsel/otomatik.png)
 
