@@ -113,7 +113,7 @@ Discord bağlantısı için bir program, ping için başka biri, mikrofon için 
 2. WARP kurulu değilse panel kurmayı teklif eder.
 3. Ses sürücüsü kurarsan bilgisayarını yeniden başlat, yoksa ses ayarları düzgün çalışmaz.
 
-Bir daha indirmen gerekmez: yeni sürüm çıkınca panel haber verir, **Güncelle** dersin, biter.
+Bir daha indirmen gerekmez: yeni sürüm çıkınca panel haber verir, **Güncelle** dersin, biter. İstediğin an Panel sekmesinden kendin de bakabilirsin.
 
 ## Neden güvenebilirsin?
 
