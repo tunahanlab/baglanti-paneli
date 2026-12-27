@@ -104,9 +104,15 @@ Saatin yanındaki simgeye sağ tıkla. WARP'ı aç kapat, nerede kullanılacağ�
 
 <p align="center"><img src="gorsel/menu.png" width="262" alt="Saat yanındaki menü"></p>
 
+### 🚀 Performans
+**Sistem** sekmesinde.
+- **Performans kontrolü:** 144 Hz ekran 60'ta mı kalmış, güç tasarrufu açık mı, RAM tek parça ya da yavaş mı bakar
+- **Ekran kartı:** kullanımı, belleği ve en çok kullanan programlar, NVIDIA'da sıcaklığı
+- **Son 10 dakika:** açarsan takılma anında neyin dolduğunu ve hangi programın doldurduğunu gösterir. Diske yazılmaz
+
 ### 🧩 Bölümler: kullanmadığını kapat
 **Panel** sekmesindeki **Bölümler** kartından Ses, Güvenlik ve Araçlar'ı ayrı ayrı kapatırsın.
-- **Arkada da durur:** sekmesi gizlenir, işi biter
+- **Arkada da durur:** sekmesinde "Kapalı" yazar, üstüne tıklayıp geri açarsın
 - **Ayarların kalır:** yeniden açınca geri gelir
 - **Windows'un virüs korumasına dokunmaz**
 

@@ -14,6 +14,8 @@ BİLGİSAYARINDA OKUDUKLARI (dışarı gönderilmez)
 - Sistem sekmesi açıkken programların adı, bellek ve işlemci kullanımı, Bluetooth kulaklığın adı ve pili, kaydedilmez
 - Mikrofon: yalnızca Dinle'ye basınca "Sesimi düzelt"e basınca ya da "Bağlantı Mikrofon" açıkken açılır. Ses kulaklığına verilir, kaydedilmez ve gönderilmez
 - Mikrofonu o an açık olan programların ve Windows ile açılan programların adları, kaydedilmez
+- Sistem sekmesi açıkken ekran hızı, güç planı, RAM'in hızı, ekran kartının kullanımı ve onu kullanan programlar
+- "Son 10 dakika" açıksa 5 saniyede bir işlemci, RAM, ekran kartı ve en çok kullanan program. Yalnızca bellekte, diske yazılmaz
 - Dock açıksa: açık pencerelerin programları, saatin yanındaki simgeler ve sağ tıkladığın simgenin menü satırları
 - "Kontrol et"e basınca: Discord'un program dosyaları, zamanlanmış görevler ve açılış kayıtları. Kaydedilmez
 - "Dosyayı açmadan bak"a bıraktığın dosya: adı, türü, imzası ve arşivse içindeki dosya adları. Kaydedilmez
