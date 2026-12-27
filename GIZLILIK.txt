@@ -9,13 +9,16 @@ BİLGİSAYARINDA OKUDUKLARI (dışarı gönderilmez)
 - Kurulu Steam, Epic ve Xbox oyunlarının adları
 - LoL maç kayıtları: ping, kayıp, süre ve maç sunucusu
 - Roblox kayıtları: bağlı olduğun oyun sunucusu
+- Discord'un ses kaydı: yalnızca ses pingi, paket sayısı ve bağlantı durumu; kiminle, nerede konuştuğun okunmaz
+- "Disk temizliği"nde Tara'ya basınca geçici klasörlerdeki dosyaların boyutu ve tarihi
 - Ağ kartının durumu ve hızı
-- Araçlar sekmesi açıkken, ya da indirme uyarısı açıksa oyun sırasında programların adı ve kullandığı internet miktarı; hangi adrese bağlandıkları kaydedilmez
+- "İnterneti kim kullanıyor" kartı açıkken, ya da indirme uyarısı açıksa oyun sırasında programların adı ve kullandığı internet miktarı; hangi adrese bağlandıkları kaydedilmez
 - Sistem sekmesi açıkken programların adı, bellek ve işlemci kullanımı, Bluetooth kulaklığın adı ve pili, kaydedilmez
-- Mikrofon: yalnızca Dinle'ye basınca "Sesimi düzelt"e basınca ya da "Bağlantı Mikrofon" açıkken açılır. Ses kulaklığına verilir, kaydedilmez ve gönderilmez
+- Mikrofon: yalnızca Dinle'ye ya da "Sesimi düzelt"e basınca ya da "Bağlantı Mikrofon" açıkken açılır. Ses kulaklığına verilir, kaydedilmez ve gönderilmez
 - Mikrofonu o an açık olan programların ve Windows ile açılan programların adları, kaydedilmez
 - Sistem sekmesi açıkken ekran hızı, güç planı, RAM'in hızı, ekran kartının kullanımı ve onu kullanan programlar
 - "Son 10 dakika" açıksa 5 saniyede bir işlemci, RAM, ekran kartı ve en çok kullanan program. Yalnızca bellekte, diske yazılmaz
+- Ana ekran ya da Bağlantı sekmesi açıkken: açık programların bağlantısı WARP'tan mı kendi internetinden mi çıkıyor. Adresler gösterilmez, kaydedilmez
 - Dock açıksa: açık pencerelerin programları, saatin yanındaki simgeler ve sağ tıkladığın simgenin menü satırları
 - "Kontrol et"e basınca: Discord'un program dosyaları, zamanlanmış görevler ve açılış kayıtları. Kaydedilmez
 - "Dosyayı açmadan bak"a bıraktığın dosya: adı, türü, imzası ve arşivse içindeki dosya adları. Kaydedilmez
@@ -25,10 +28,12 @@ BİLGİSAYARINDA OKUDUKLARI (dışarı gönderilmez)
 
 
 BİLGİSAYARINDA SAKLADIKLARI
-- ayar.json: düğmelerin durumu ve WARP'la açılması için seçtiğin uygulamaların adı
+- ayar.json: düğmelerin durumu, WARP'la açılması için seçtiğin uygulamaların adı ve "Oyun ekle" ile eklediğin oyunların adı ve dosya yeri
+- kart-boy.txt: kartların ekrandaki yüksekliği, pencere düzgün açılsın diye
 - gecmis.csv: dakikalık ping ve kopma kaydı, 7 gün saklanır, kapatabilirsin
 - kullanim-kaydi.json: yalnızca "Kullanımı kaydet" açıksa. Program adı, günlük miktar ve son kullanım saati,
   30 gün saklanır. Girdiğin siteler kaydedilmez
+- oyun-mac.json: oyun başına son oturumun pingleri; oyunun adı ve saati durur, sunucu adresi yazılmaz. 60 gün
 - oyun-ping.csv: "Geçmişi kaydet" açıksa yüklü oyunların sunucularına yarım saatte bir ping, 31 gün
 - kurulum.txt: WARP kurulurken ya da silinirken geçen adımlar ve hata kodu
 - hata.txt: panel hata verirse nedeni (yalnızca hata olursa oluşur)

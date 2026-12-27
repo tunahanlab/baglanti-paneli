@@ -31,9 +31,24 @@
 
 ## Neler yapar
 
+### 🏠 Ana ekran: ne istersen o
+- **Kartları sen seçersin:** "Ana ekranı düzenle" ile sürükleyip yerini değiştir, istemediğini çıkar, yenisini ekle
+- **Uygulamaların hangi yoldan gidiyor?** WARP'tan mı, doğrudan mı, canlı çizimde görürsün
+- **Modlar:** yayın modu, ses, güvenlik, ölçümler, Dock ve kısayol tek dokunuşla açılır, kapanır
+- **Ayarların kaybolmaz:** değiştirdiğin an kaydedilir, dosyaya yedekleyip geri yüklersin
+
+![Ana ekran](gorsel/panel.png)
+
+<p align="center"><sub>Görsellerdeki değerler örnektir.</sub></p>
+
+### 🎮 Oyunlar
+- **Hepsi tek kartta:** Steam, Epic, Xbox, Riot ve Roblox oyunlarını kendisi bulur, bulamadığını **Oyun ekle** ile eklersin
+- **Oyun başına yol:** doğrudan mı, WARP mı, sen seç. İstersen iki yolu ölçer, belirgin biçimde iyi olanı kendisi kullanır
+- **Oynat düğmesi:** oyunu panelden aç, pingi oynarken ölçülsün
+
 ### ⚡ Ping ve bağlantı
 - **Canlı ping:** ortalama, oynama, kayıp ve son 24 saatteki yükselmeler
-- **En iyi yolu bulur:** oyunun için WARP mı, kendi internetin mi daha hızlı, ölçer ve geçirir
+- **Discord ses:** görüşmedeyken ses pingi ve kaybı. Sorun evde mi, WARP'ta mı, Discord'da mı söyler
 - **Tek düğmeyle WARP:** indirir, arkada kurar, bağlar. Kurulum penceresiyle uğraşmazsın
 - **Gezinirken sessiz:** tarayıcı öndeyken panel arkadaki yoklamalarını durdurur
 - **Discord güçlü ekran kartında:** iki ekran kartın varsa yayınları güçlü olan çözer, siyah kalan yayınlarda dene
@@ -43,8 +58,6 @@
 - **Sunucular:** Discord, Roblox, Riot ve Steam çalışıyor mu, tek bakışta
 - **Bir kez ayarla:** bilgisayarı açınca WARP kendiliğinden bağlanır, ayarların uygulanır
 
-![Panel sekmesi](gorsel/panel.png)
-
 ### 🎯 WARP nerede kullanılsın? Sen seç
 - **Her şeyde:** WARP hep bağlı kalır, bütün bilgisayar ondan geçer. Tıkanırsa videolar kendi internetine alınır
 - **Yalnızca seçtiklerimde:** Discord, Roblox ya da seçtiğin uygulama açılınca bağlanır, hiçbiri açık değilken kendi internetindesin
@@ -52,8 +65,6 @@
 Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e bas, yanından seç, bitti. Uygulama açılınca WARP ona göre açılır ya da kesilir, kapanınca eski haline döner.
 
 > WARP bütün bilgisayarı kapsar, tek bir uygulamayı ayıramaz. Discord ya da bir oyun açıkken kopma olmasın diye WARP kesilmez, "Kendi internetim" seçtiğin uygulama da o sırada WARP'tan gider.
-
-![Otomatik sekmesi](gorsel/otomatik.png)
 
 ### 🛡️ Güvenlik
 - **Güvenlik puanı:** korumaların 100 üzerinden özeti ve önce neye bakacağın
@@ -87,7 +98,7 @@ Bunların bir kısmı için ücretsiz VB-CABLE ve Equalizer APO gerekir. Panel �
 ### 🎥 Yayıncılar ve OBS
 Yayında en son isteyeceğin şey ekrana düşen bir bildirim ya da cızırdayan bir mikrofon.
 
-- **Yayın modu:** Otomatik sekmesinde "OBS açılınca yayın modu"nu bir kez aç, sonrası kendiliğinden. OBS ya da Streamlabs açılınca devreye girer, panelin bildirimlerini susturur, program ve oyun bilgilerini gizler. OBS kapanınca o da kapanır
+- **Yayın modu:** Ayarlar sekmesinde "OBS açılınca yayın modu"nu bir kez aç, sonrası kendiliğinden. OBS ya da Streamlabs açılınca devreye girer, panelin bildirimlerini susturur, program ve oyun bilgilerini gizler. OBS kapanınca o da kapanır
 - **Ping göstergesi:** sahnene eklenen küçük canlı pencere. OBS'te **Pencere Yakalama** ile seç, istediğin köşeye koy
 - **Temiz mikrofon:** Ses sekmesinden kur, OBS'te ses kaynağı olarak **Bağlantı Mikrofon**'u seç, izleyicilerin ayarlı ve temizlenmiş sesini duysun
 - **IP adresin görünmez:** panel hiçbir ekranında IP adresi ya da konum göstermez
@@ -108,10 +119,12 @@ Saatin yanındaki simgeye sağ tıkla. WARP'ı aç kapat, nerede kullanılacağ�
 **Sistem** sekmesinde.
 - **Performans kontrolü:** 144 Hz ekran 60'ta mı kalmış, güç tasarrufu açık mı, RAM tek parça ya da yavaş mı bakar
 - **Ekran kartı:** kullanımı, belleği ve en çok kullanan programlar, NVIDIA'da sıcaklığı
+- **Disk temizliği:** geçici dosyalar, önbellek ve çöp kutusu. Ne sileceğini sen seçersin, silmeden sorar
+- **RAM ve işlemci:** en çok kim kullanıyor, arkada boşuna çalışanı onayınla kapatır
 - **Son 10 dakika:** açarsan takılma anında neyin dolduğunu ve hangi programın doldurduğunu gösterir. Diske yazılmaz
 
 ### 🧩 Bölümler: kullanmadığını kapat
-**Panel** sekmesindeki **Bölümler** kartından Ses, Güvenlik ve Araçlar'ı ayrı ayrı kapatırsın.
+**Ayarlar** sekmesindeki **Bölümler** kartından ya da ana ekrandaki **Modlar**'dan Ses, Güvenlik ve Ölçümler'i ayrı ayrı kapatırsın.
 - **Arkada da durur:** sekmesinde "Kapalı" yazar, üstüne tıklayıp geri açarsın
 - **Ayarların kalır:** yeniden açınca geri gelir
 - **Windows'un virüs korumasına dokunmaz**
@@ -123,11 +136,10 @@ Kapalı gelir, **Sistem** sekmesinden açarsın. Windows 11'de çalışır.
 - **Yolundan çekilir:** pencereler ekranın tamamını kullanır, tam ekran oyunda kaybolur
 - **Kapatınca eski haline döner:** Windows'un dosyalarına dokunmaz, çubuğunu yalnızca gizler
 
-<details><summary><b>Araçlar ve Sistem sekmeleri</b>: hız testi, haftalık özet, interneti kim kullanıyor, RAM ve işlemci</summary>
-
-![Araçlar sekmesi](gorsel/araclar.png)
-![Sistem sekmesi](gorsel/sistem.png)
-</details>
+### 📈 Ölçümler
+- **Hız testi:** istersen WARP ile kendi internetini karşılaştırır
+- **Son 24 saat ve haftalık özet:** kopmalar, en kötü saat, sağlayıcına göndermek için kopyala
+- **İnterneti kim kullanıyor?** Hangi program ne kadar indiriyor, yüklüyor
 
 ## Beş ayrı araç yerine tek panel
 
@@ -145,14 +157,14 @@ Discord bağlantısı için bir program, ping için başka biri, mikrofon için 
 2. WARP kurulu değilse panel kurmayı teklif eder.
 3. Ses sürücüsü kurarsan bilgisayarını yeniden başlat, yoksa ses ayarları düzgün çalışmaz.
 
-Bir daha indirmen gerekmez: yeni sürüm çıkınca panel haber verir, **Güncelle** dersin, biter. İstediğin an Panel sekmesinden kendin de bakabilirsin.
+Bir daha indirmen gerekmez: yeni sürüm çıkınca panel haber verir, **Güncelle** dersin, biter. İstediğin an ana ekrandan kendin de bakabilirsin.
 
 ## Neden güvenebilirsin?
 
 - **Verini toplamaz.** Hangi adrese neden bağlandığı tek tek yazılı: [GIZLILIK.txt](GIZLILIK.txt)
 - **Yönetici izni istemeden kurulur.** İzin yalnızca gereken özelliği açarken, nedeni yazılarak sorulur.
 - **Güncellemeler imzalı.** İmzası tutmayan dosya kurulmaz.
-- **İz bırakmadan kalkar.** Araçlar sekmesinde "Uygulamayı kaldır". WARP'ı ve ses sürücülerini de siler, kalmasını istediğini sen seçersin.
+- **İz bırakmadan kalkar.** Ayarlar sekmesinde "Uygulamayı kaldır". WARP'ı ve ses sürücülerini de siler, kalmasını istediğini sen seçersin.
 
 ## Sık sorulanlar
 
@@ -188,7 +200,7 @@ Hayır. Panel hiçbir hesabının şifresini istemez. İsteyen bir kopya görür
 
 <details><summary><b>Bilgisayarımı yavaşlatır mı?</b></summary>
 
-Test bilgisayarımızda arka planda işlemcinin yaklaşık %0,1'ini ve 45 MB bellek kullandı. Senin bilgisayarında farklı olabilir.
+Test bilgisayarımızda panel açıkken yaklaşık 120 MB, pencere arkadayken 35 MB kadar RAM kullandı. Senin bilgisayarında farklı olabilir.
 </details>
 
 ---
