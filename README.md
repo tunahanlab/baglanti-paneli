@@ -98,6 +98,12 @@ Saatin yanındaki simgeye sağ tıkla. WARP'ı aç kapat, nerede kullanılacağ�
 
 <p align="center"><img src="gorsel/menu.png" width="262" alt="Saat yanındaki menü"></p>
 
+### 🧩 Bölümler: kullanmadığını kapat
+**Panel** sekmesindeki **Bölümler** kartından Ses, Güvenlik ve Araçlar'ı ayrı ayrı kapatırsın.
+- **Arkada da durur:** sekmesi gizlenir, işi biter
+- **Ayarların kalır:** yeniden açınca geri gelir
+- **Windows'un virüs korumasına dokunmaz**
+
 ### ✨ Dock: Windows çubuğunun yerine
 Kapalı gelir, **Sistem** sekmesinden açarsın. Windows 11'de çalışır.
 - **Altta büyüyen simgeler:** **+** ile program ekler, sağ tıkla çıkarırsın
