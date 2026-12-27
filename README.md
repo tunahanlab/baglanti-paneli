@@ -56,6 +56,12 @@ Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e
 ![Otomatik sekmesi](gorsel/otomatik.png)
 
 ### 🛡️ Güvenlik
+- **Güvenlik puanı:** korumaların 100 üzerinden özeti ve önce neye bakacağın
+- **Discord güvende mi?** Dosyalarına kod eklenmiş mi bakar
+- **Gizli başlayanlar:** zamanlanmış görevlerdeki ve açılış kayıtlarındaki şüpheliler
+- **Dosyayı açmadan bak:** sürükle bırak, türünü gizliyor mu, imzası var mı, Defender ne diyor
+- **Şifre sızmış mı?** Şifren gönderilmez, yalnızca özetinin ilk 5 harfi sorulur
+- **Uzaktan erişim uyarısı:** AnyDesk, TeamViewer gibi bir program açılınca haber verir
 - **Virüs taraması:** Microsoft Defender ile hızlı, dosya ya da klasör
 - **11 koruma tek ekranda:** kapalı olanı gösterir, ayarına götürür
 - **Mikrofonunu kim dinliyor?** O an açık tutan programları gösterir

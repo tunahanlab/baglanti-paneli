@@ -15,6 +15,9 @@ BİLGİSAYARINDA OKUDUKLARI (dışarı gönderilmez)
 - Mikrofon: yalnızca Dinle'ye basınca "Sesimi düzelt"e basınca ya da "Bağlantı Mikrofon" açıkken açılır. Ses kulaklığına verilir, kaydedilmez ve gönderilmez
 - Mikrofonu o an açık olan programların ve Windows ile açılan programların adları, kaydedilmez
 - Dock açıksa: açık pencerelerin programları, saatin yanındaki simgeler ve sağ tıkladığın simgenin menü satırları
+- "Kontrol et"e basınca: Discord'un program dosyaları, zamanlanmış görevler ve açılış kayıtları. Kaydedilmez
+- "Dosyayı açmadan bak"a bıraktığın dosya: adı, türü, imzası ve arşivse içindeki dosya adları. Kaydedilmez
+- Uzaktan erişim uyarısı açıksa: AnyDesk, TeamViewer gibi bir program açık mı
 - Microsoft Defender'ın durumu: koruma açık mı, liste ve son tarama tarihi
 - Defender'ın engelleme ve tarama kayıtları: uyarı ve geçmiş göstermek için
 
@@ -37,6 +40,8 @@ BİLGİSAYARINDA SAKLADIKLARI
 Durum ve ping ölçmek için aşağıdakilere bağlanır. Bu adresler, girdiğin her site gibi IP adresini görür.
 - Cloudflare (1.1.1.1, 1.0.0.1, cloudflare.com) ve Google (8.8.8.8): ping ve internet kontrolü
 - discord.com ve discordstatus.com
+- api.pwnedpasswords.com: yalnızca "Şifre sızmış mı"da Kontrol et'e basınca. Şifre gönderilmez, SHA-1 özetinin
+  ilk 5 harfi sorulur, sonuç bilgisayarında karşılaştırılır. Şifre kaydedilmez
 - cloudflare-dns.com ve dns.google: Discord ve Roblox'un güncel adresini sormak için
 - roblox.com ve Roblox sunucuları
 - github.com: panel açılınca ve yarım saatte bir yeni sürüm var mı diye bakmak ve onaylarsan indirmek için. Bilgisayarın hakkında bir şey gönderilmez
