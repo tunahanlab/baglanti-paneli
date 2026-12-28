@@ -23,7 +23,7 @@
 |---|---|
 | Oyunun ortasında ping fırlıyor | Pingi canlı izler. Yüksek kalırsa WARP sunucusunu yeniler, oyundayken bağlantını kesmemek için bekler |
 | "Sorun bende mi, internette mi?" | **Sorunu bul**'a bas: modem mi, internet mi, WARP mı, Discord mu, söyler |
-| WARP'ı her seferinde elle açıp kapatmak | Anahtarını bir kez aç: Discord ya da Roblox açılınca WARP kendiliğinden bağlanır |
+| WARP'ı her seferinde elle açıp kapatmak | WARP hep açık gelir, ondan neyin geçeceğini sen seçersin |
 | Bir uygulama WARP'la, öbürü onsuz iyi | Uygulama başına **WARP** ya da **Kendi internetim** seçersin |
 | "Mikrofonun cızırdıyor" diyorlar | Cızırtıyı ve dip sesi temizler. Discord, Zoom ve oyunlar temiz sesini duyar |
 | Yayındayken ekrana bildirim düşüyor | OBS açılınca yayın modu kendisi açılır, panelin bildirimleri ve oyun bilgilerin gizlenir |
@@ -52,7 +52,7 @@
 - **Tek düğmeyle WARP:** indirir, arkada kurar, bağlar. Kurulum penceresiyle uğraşmazsın
 - **Gezinirken sessiz:** tarayıcı öndeyken panel arkadaki yoklamalarını durdurur
 - **Discord güçlü ekran kartında:** iki ekran kartın varsa yayınları güçlü olan çözer, siyah kalan yayınlarda dene
-- **Siteler donmasın:** açarsan siteler kendi internetinden açılır, WARP'ta yalnızca Discord ve Roblox kalır. Tarayıcın, görüşmen ve oyunun kapanınca uygulanır, siteler açılmazsa kendini geri alır
+- **Siteler donmasın:** tarayıcıyı seçmediysen siteler kendi internetinden açılır, WARP'ta yalnızca Discord ve Roblox kalır. Tarayıcın, görüşmen ve oyunun kapanınca uygulanır, siteler açılmazsa kendini geri alır
 - **Videolar WARP'a takılmaz:** YouTube, Twitch ve Netflix kendiliğinden kendi internetinden açılır
 - **Roblox kendi yolunu bulur:** WARP tıkanırsa sonraki oyun kendi internetinden açılır, ayar gerekmez
 - **Sunucular:** Discord, Roblox, Riot ve Steam çalışıyor mu, tek bakışta
@@ -60,11 +60,11 @@
 
 ### 🎯 WARP nerede kullanılsın? Sen seç
 - **Her şeyde:** WARP hep bağlı kalır, bütün bilgisayar ondan geçer. Tıkanırsa videolar kendi internetine alınır
-- **Yalnızca seçtiklerimde:** Discord, Roblox ya da seçtiğin uygulama açılınca bağlanır, hiçbiri açık değilken kendi internetindesin
+- **Yalnızca seçtiklerimde:** WARP yine bağlı kalır ama ondan yalnızca Discord ve Roblox geçer, geri kalanı kendi internetinden gider
 
 Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e bas, yanından seç, bitti. Uygulama açılınca WARP ona göre açılır ya da kesilir, kapanınca eski haline döner.
 
-> WARP bütün bilgisayarı kapsar, tek bir uygulamayı ayıramaz. Discord ya da bir oyun açıkken kopma olmasın diye WARP kesilmez, "Kendi internetim" seçtiğin uygulama da o sırada WARP'tan gider.
+> Discord ve Roblox dışında bir uygulamaya ya da oyuna WARP seçersen, WARP onu tek başına ayıramaz: o uygulama açılınca bütün bilgisayar için bağlanır, kapanınca kesilir. Discord ya da bir oyun açıkken kopma olmasın diye WARP kesilmez, "Kendi internetim" seçtiğin uygulama da o sırada WARP'tan gider.
 
 ### 🛡️ Güvenlik
 - **Güvenlik puanı:** korumaların 100 üzerinden özeti ve önce neye bakacağın
