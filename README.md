@@ -25,7 +25,7 @@
 | "Sorun bende mi, internette mi?" | **Sorunu bul**'a bas: modem mi, internet mi, WARP mı, Discord mu, söyler |
 | WARP'ı her seferinde elle açıp kapatmak | WARP hep açık gelir, ondan neyin geçeceğini sen seçersin |
 | Bir uygulama WARP'la, öbürü onsuz iyi | Uygulama başına **WARP** ya da **Kendi internetim** seçersin |
-| "Mikrofonun cızırdıyor" diyorlar | Cızırtıyı ve dip sesi temizler. Discord, Zoom ve oyunlar temiz sesini duyar |
+| "Klavyen duyuluyor", "mikrofonun cızırdıyor" diyorlar | Tuş sesini, cızırtıyı ve dip sesi azaltır. Discord, Zoom ve oyunlar temiz sesini duyar |
 | Yayındayken ekrana bildirim düşüyor | OBS açılınca yayın modu kendisi açılır, panelin bildirimleri ve oyun bilgilerin gizlenir |
 | Her yerde reklam | Bilinen reklam ve takip adreslerini bütün bilgisayarda engeller |
 
@@ -85,6 +85,8 @@ Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e
 
 ### 🎙️ Ses
 - **Ayarlanabilir mikrofon:** seviye, kazanç, bas, netlik ve tiz, hepsi elinde
+- **Klavye sesini azalt:** susarken tuş ve fare sesini keser, konuşurken araya giren vuruşları bastırır
+- **Kalınlaştır ya da incelt:** sesini istediğin kadar değiştir, ya da Kalın, İnce, Dev, Sincap seç
 - **Temiz ses:** cızırtı, uğultu ve dip ses azaltma
 - **Hazır sesler:** Stüdyo, Baslı, Radyo, Sahne ve dahası, 8 bantlı ekolayzır
 - **Kaliteli kulaklık sesi:** bas ve tizi zevkine göre ayarla, kısık sesi yükselt
