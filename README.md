@@ -42,8 +42,8 @@
 <p align="center"><sub>Görsellerdeki değerler örnektir.</sub></p>
 
 ### 🎮 Oyunlar
-- **Hepsi tek kartta:** Steam, Epic, Xbox, Riot ve Roblox oyunlarını kendisi bulur, bulamadığını **Oyun ekle** ile eklersin
-- **Oyun başına yol:** doğrudan mı, WARP mı, sen seç. İstersen iki yolu ölçer, belirgin biçimde iyi olanı kendisi kullanır
+- **Hepsi tek kartta:** Steam, Epic, Xbox, Riot, EA, Ubisoft, Battle.net, Rockstar, GOG, Roblox ve Minecraft oyunlarını kendisi bulur, bulamadığını **Oyun ekle** ile eklersin
+- **Oyun başına yol:** doğrudan mı, WARP mı, sen seç. İstersen iki yolu ölçer, belirgin biçimde iyi olanı kendisi kullanır; senin seçtiğin oyuna karışmaz
 - **Oynat düğmesi:** oyunu panelden aç, pingi oynarken ölçülsün
 
 ### ⚡ Ping ve bağlantı

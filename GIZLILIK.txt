@@ -6,7 +6,7 @@ Hesap, reklam, takip ya da kullanım istatistiği yoktur.
 
 BİLGİSAYARINDA OKUDUKLARI (dışarı gönderilmez)
 - Açık programların adları ve yerleri: Discord, Roblox, tarayıcı, OBS ya da bir oyun açık mı anlamak için
-- Kurulu Steam, Epic ve Xbox oyunlarının adları
+- Kurulu oyunların adı ve yeri: Steam, Epic, Xbox, Riot, EA, Ubisoft, GOG, Rockstar ve Windows'un program listesindeki bilinen oyunlar
 - LoL maç kayıtları: ping, kayıp, süre ve maç sunucusu
 - Roblox kayıtları: bağlı olduğun oyun sunucusu
 - Discord'un ses kaydı: yalnızca ses pingi, paket sayısı ve bağlantı durumu; kiminle, nerede konuştuğun okunmaz
