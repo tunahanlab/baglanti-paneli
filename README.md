@@ -57,6 +57,7 @@
 - **Roblox kendi yolunu bulur:** WARP tıkanırsa sonraki oyun kendi internetinden açılır, ayar gerekmez
 - **Sunucular:** Discord, Roblox, Riot ve Steam çalışıyor mu, tek bakışta
 - **Bir kez ayarla:** bilgisayarı açınca WARP kendiliğinden bağlanır, ayarların uygulanır
+- **Wi-Fi kopunca toparlar:** bağlantı geri gelince WARP kapalı ya da takılı kaldıysa kendisi yeniden bağlar
 
 ### 🎯 WARP nerede kullanılsın? Sen seç
 - **Her şeyde:** WARP hep bağlı kalır, bütün bilgisayar ondan geçer. Tıkanırsa videolar kendi internetine alınır
