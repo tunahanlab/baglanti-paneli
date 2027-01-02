@@ -1,10 +1,17 @@
+<p align="center"><a href="https://github.com/tunahanlab/baglanti-paneli/releases/latest/download/BaglantiPaneli-Kurulum.exe"><img src="gorsel/kapak.jpg" alt="Bağlantı Paneli: bağlantını, güvenliğini ve sesini tek pencereden yönet"></a></p>
+
 <h1 align="center">Bağlantı Paneli</h1>
 
-<h3 align="center">Yüksek pinge savaş aç.</h3>
+<p align="center">
+  İnternet bağlantını, oyunlarını, güvenliğini ve sesini tek pencereden yöneten ücretsiz Windows programı.<br>
+  Hesap yok, reklam yok, takip yok.
+</p>
 
 <p align="center">
-  Discord, Roblox, oyunların, güvenliğin ve sesin tek panelde.<br>
-  <b>Ücretsiz.</b> Hesap yok, reklam yok, takip yok.
+  <a href="https://github.com/tunahanlab/baglanti-paneli/releases/latest"><img src="https://img.shields.io/github/v/release/tunahanlab/baglanti-paneli?style=flat-square&label=s%C3%BCr%C3%BCm&color=0A84FF" alt="Son sürüm"></a>
+  <img src="https://img.shields.io/badge/Windows-10_ve_11-2b2d33?style=flat-square" alt="Windows 10 ve 11">
+  <img src="https://img.shields.io/badge/dil-Türkçe-2b2d33?style=flat-square" alt="Dil: Türkçe">
+  <img src="https://img.shields.io/badge/fiyat-ücretsiz-2b2d33?style=flat-square" alt="Ücretsiz">
 </p>
 
 <p align="center">
@@ -12,14 +19,14 @@
 </p>
 
 <p align="center">
-  Windows 10 ve 11, 64 bit · <a href="#kurulum">Nasıl kurulur?</a> · <a href="#neler-yapar">Neler yapar?</a> · <a href="#beş-ayrı-araç-yerine-tek-panel">Farkı ne?</a> · <a href="#sık-sorulanlar">Sık sorulanlar</a> · <a href="https://github.com/tunahanlab/baglanti-paneli/releases">Tüm sürümler</a>
+  <a href="#neler-yapar">Özellikler</a> · <a href="#kurulum">Kurulum</a> · <a href="#güvenlik-ve-gizlilik">Güvenlik ve gizlilik</a> · <a href="#sık-sorulanlar">Sık sorulanlar</a> · <a href="#destek">Destek</a> · <a href="https://github.com/tunahanlab/baglanti-paneli/releases">Sürümler</a>
 </p>
 
-![Bağlantı Paneli](tanitim.png)
+---
 
-## Tanıdık geldi mi?
+## Hangi sorunu çözer?
 
-| Derdin | Panel ne yapar |
+| Durum | Panelin yaptığı |
 |---|---|
 | Oyunun ortasında ping fırlıyor | Pingi canlı izler. Yüksek kalırsa WARP sunucusunu yeniler, oyundayken bağlantını kesmemek için bekler |
 | "Sorun bende mi, internette mi?" | **Sorunu bul**'a bas: modem mi, internet mi, WARP mı, Discord mu, söyler |
@@ -31,7 +38,18 @@
 
 ## Neler yapar
 
-### 🏠 Ana ekran: ne istersen o
+| Bölüm | Kısaca |
+|---|---|
+| [Ana ekran](#ana-ekran) | Kartlarını kendin dizersin, uygulamalarının hangi yoldan gittiğini görürsün |
+| [Oyunlar](#oyunlar) | Oyunlarını bulur, her birine ayrı bağlantı yolu seçtirir |
+| [Ping ve bağlantı](#ping-ve-bağlantı) | Pingi canlı izler, WARP'ı kurar ve yönetir, sorunun yerini bulur |
+| [Güvenlik](#güvenlik) | Virüs taraması, bağlantı ve dosya kontrolü, zararlı site engeli |
+| [Ses](#ses) | Mikrofonu temizler, mikrofon ve kulaklık sesini ayarlar |
+| [Yayıncılar ve OBS](#yayıncılar-ve-obs) | Yayında bildirimleri susturur, bilgilerini gizler |
+| [Performans](#performans) | Ekran kartı, disk, RAM ve işlemci denetimi |
+| [Ölçümler](#ölçümler) | Hız testi, son 24 saat ve haftalık özet |
+
+### Ana ekran
 - **Kartları sen seçersin:** "Ana ekranı düzenle" ile sürükleyip yerini değiştir, istemediğini çıkar, yenisini ekle
 - **Uygulamaların hangi yoldan gidiyor?** WARP'tan mı, doğrudan mı, canlı çizimde görürsün
 - **Modlar:** yayın modu, ses, güvenlik, ölçümler, Dock ve kısayol tek dokunuşla açılır, kapanır
@@ -41,12 +59,12 @@
 
 <p align="center"><sub>Görsellerdeki değerler örnektir.</sub></p>
 
-### 🎮 Oyunlar
+### Oyunlar
 - **Hepsi tek kartta:** Steam, Epic, Xbox, Riot, EA, Ubisoft, Battle.net, Rockstar, GOG, Roblox ve Minecraft oyunlarını kendisi bulur, bulamadığını **Oyun ekle** ile eklersin
 - **Oyun başına yol:** doğrudan mı, WARP mı, sen seç. İstersen iki yolu ölçer, belirgin biçimde iyi olanı kendisi kullanır; senin seçtiğin oyuna karışmaz
 - **Oynat düğmesi:** oyunu panelden aç, pingi oynarken ölçülsün
 
-### ⚡ Ping ve bağlantı
+### Ping ve bağlantı
 - **Canlı ping:** ortalama, oynama, kayıp ve son 24 saatteki yükselmeler
 - **Discord ses:** görüşmedeyken ses pingi ve kaybı. Sorun evde mi, WARP'ta mı, Discord'da mı söyler
 - **Tek düğmeyle WARP:** indirir, arkada kurar, bağlar. Kurulum penceresiyle uğraşmazsın
@@ -59,7 +77,7 @@
 - **Bir kez ayarla:** bilgisayarı açınca WARP kendiliğinden bağlanır, ayarların uygulanır
 - **Wi-Fi kopunca toparlar:** bağlantı geri gelince WARP kapalı ya da takılı kaldıysa kendisi yeniden bağlar
 
-### 🎯 WARP nerede kullanılsın? Sen seç
+### WARP nerede kullanılsın?
 - **Her şeyde:** WARP hep bağlı kalır, bütün bilgisayar ondan geçer. Tıkanırsa videolar kendi internetine alınır
 - **Yalnızca seçtiklerimde:** WARP yine bağlı kalır ama ondan yalnızca Discord ve Roblox geçer, geri kalanı kendi internetinden gider
 
@@ -67,7 +85,7 @@ Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e
 
 > Discord ve Roblox dışında bir uygulamaya ya da oyuna WARP seçersen, WARP onu tek başına ayıramaz: o uygulama açılınca bütün bilgisayar için bağlanır, kapanınca kesilir. Discord ya da bir oyun açıkken kopma olmasın diye WARP kesilmez, "Kendi internetim" seçtiğin uygulama da o sırada WARP'tan gider.
 
-### 🛡️ Güvenlik
+### Güvenlik
 - **Güvenlik puanı:** korumaların 100 üzerinden özeti ve önce neye bakacağın
 - **Discord güvende mi?** Dosyalarına kod eklenmiş mi bakar
 - **Gizli başlayanlar:** zamanlanmış görevlerdeki ve açılış kayıtlarındaki şüpheliler
@@ -84,7 +102,7 @@ Spotify açılınca kendi internetin, Zoom açılınca WARP. **Uygulama seç**'e
 
 ![Güvenlik sekmesi](gorsel/guvenlik.png)
 
-### 🎙️ Ses
+### Ses
 - **Ayarlanabilir mikrofon:** seviye, kazanç, bas, netlik ve tiz, hepsi elinde
 - **Klavye sesini azalt:** susarken tuş ve fare sesini keser, konuşurken araya giren vuruşları bastırır
 - **Kalınlaştır ya da incelt:** sesini istediğin kadar değiştir, ya da Kalın, İnce, Dev, Sincap seç
@@ -98,9 +116,7 @@ Bunların bir kısmı için ücretsiz VB-CABLE ve Equalizer APO gerekir. Panel �
 
 ![Ses sekmesi](gorsel/ses.png)
 
-### 🎥 Yayıncılar ve OBS
-Yayında en son isteyeceğin şey ekrana düşen bir bildirim ya da cızırdayan bir mikrofon.
-
+### Yayıncılar ve OBS
 - **Yayın modu:** Ayarlar sekmesinde "OBS açılınca yayın modu"nu bir kez aç, sonrası kendiliğinden. OBS ya da Streamlabs açılınca devreye girer, panelin bildirimlerini susturur, program ve oyun bilgilerini gizler. OBS kapanınca o da kapanır
 - **Ping göstergesi:** sahnene eklenen küçük canlı pencere. OBS'te **Pencere Yakalama** ile seç, istediğin köşeye koy
 - **Temiz mikrofon:** Ses sekmesinden kur, OBS'te ses kaynağı olarak **Bağlantı Mikrofon**'u seç, izleyicilerin ayarlı ve temizlenmiş sesini duysun
@@ -110,15 +126,15 @@ Yayında en son isteyeceğin şey ekrana düşen bir bildirim ya da cızırdayan
 
 > Yayın modu yalnızca panelin bildirimlerini susturur. Discord ve Windows bildirimleri için Windows'un "Rahatsız etme" modunu da aç.
 
-### 🎛️ Sana uyan arayüz
+### Sana uyan arayüz
 Pencereyi istediğin boya getir, kartlar kendiliğinden dizilir. WARP'ı saate bağla, `Ctrl + Shift + F8` ile oyundan çıkmadan aç kapat.
 
-### 🖱️ Paneli açmadan yönet
+### Paneli açmadan yönet
 Saatin yanındaki simgeye sağ tıkla. WARP'ı aç kapat, nerede kullanılacağını seç, uygulama ekle, virüs taraması başlat, mikrofonunu sustur. WARP açıkken simge renkli, kapalıyken gri.
 
 <p align="center"><img src="gorsel/menu.png" width="262" alt="Saat yanındaki menü"></p>
 
-### 🚀 Performans
+### Performans
 **Sistem** sekmesinde.
 - **Performans kontrolü:** 144 Hz ekran 60'ta mı kalmış, güç tasarrufu açık mı, RAM tek parça ya da yavaş mı bakar
 - **Ekran kartı:** kullanımı, belleği ve en çok kullanan programlar, NVIDIA'da sıcaklığı
@@ -126,20 +142,20 @@ Saatin yanındaki simgeye sağ tıkla. WARP'ı aç kapat, nerede kullanılacağ�
 - **RAM ve işlemci:** en çok kim kullanıyor, arkada boşuna çalışanı onayınla kapatır
 - **Son 10 dakika:** açarsan takılma anında neyin dolduğunu ve hangi programın doldurduğunu gösterir. Diske yazılmaz
 
-### 🧩 Bölümler: kullanmadığını kapat
+### Kullanmadığın bölümü kapat
 **Ayarlar** sekmesindeki **Bölümler** kartından ya da ana ekrandaki **Modlar**'dan Ses, Güvenlik ve Ölçümler'i ayrı ayrı kapatırsın.
 - **Arkada da durur:** sekmesinde "Kapalı" yazar, üstüne tıklayıp geri açarsın
 - **Ayarların kalır:** yeniden açınca geri gelir
 - **Windows'un virüs korumasına dokunmaz**
 
-### ✨ Dock: Windows çubuğunun yerine
-Kapalı gelir, **Sistem** sekmesinden açarsın. Windows 11'de çalışır.
+### Dock
+Windows görev çubuğunun yerine geçer. Kapalı gelir, **Sistem** sekmesinden açarsın. Windows 11'de çalışır.
 - **Altta büyüyen simgeler:** **+** ile program ekler, sağ tıkla çıkarırsın
 - **Sağ üstte küçük simgeler:** programların kendi menüsü, WARP, ping, pil ve saat
 - **Yolundan çekilir:** pencereler ekranın tamamını kullanır, tam ekran oyunda kaybolur
 - **Kapatınca eski haline döner:** Windows'un dosyalarına dokunmaz, çubuğunu yalnızca gizler
 
-### 📈 Ölçümler
+### Ölçümler
 - **Hız testi:** istersen WARP ile kendi internetini karşılaştırır
 - **Son 24 saat ve haftalık özet:** kopmalar, en kötü saat, sağlayıcına göndermek için kopyala
 - **İnterneti kim kullanıyor?** Hangi program ne kadar indiriyor, yüklüyor
@@ -156,13 +172,19 @@ Discord bağlantısı için bir program, ping için başka biri, mikrofon için 
 
 ## Kurulum
 
+| Gereken | |
+|---|---|
+| İşletim sistemi | Windows 10 ya da 11, 64 bit |
+| Bağlantı özellikleri | Cloudflare WARP; yoksa panel kurmayı teklif eder |
+| Ses özellikleri | Bir kısmı için VB-CABLE ve Equalizer APO; panel sorup kurar |
+
 1. [BaglantiPaneli-Kurulum.exe](https://github.com/tunahanlab/baglanti-paneli/releases/latest/download/BaglantiPaneli-Kurulum.exe) dosyasını indir ve aç.
 2. WARP kurulu değilse panel kurmayı teklif eder.
 3. Ses sürücüsü kurarsan bilgisayarını yeniden başlat, yoksa ses ayarları düzgün çalışmaz.
 
 Bir daha indirmen gerekmez: yeni sürüm çıkınca panel haber verir, **Güncelle** dersin, biter. İstediğin an ana ekrandan kendin de bakabilirsin.
 
-## Neden güvenebilirsin?
+## Güvenlik ve gizlilik
 
 - **Verini toplamaz.** Hangi adrese neden bağlandığı tek tek yazılı: [GIZLILIK.txt](GIZLILIK.txt)
 - **Yönetici izni istemeden kurulur.** İzin yalnızca gereken özelliği açarken, nedeni yazılarak sorulur.
@@ -205,6 +227,12 @@ Hayır. Panel hiçbir hesabının şifresini istemez. İsteyen bir kopya görür
 
 Test bilgisayarımızda panel açıkken yaklaşık 120 MB, pencere arkadayken 35 MB kadar RAM kullandı. Senin bilgisayarında farklı olabilir.
 </details>
+
+## Destek
+
+Sorun bildirmek ya da öneride bulunmak için [Issues](https://github.com/tunahanlab/baglanti-paneli/issues/new/choose) bölümünü kullan. Panelin sürümünü ve ne yaptığında olduğunu yazman yeterli; ekran görüntüsünde kişisel bilgin varsa kapat.
+
+Bu depo programın tanıtım ve indirme sayfasıdır, kaynak kod burada yer almaz.
 
 ---
 
