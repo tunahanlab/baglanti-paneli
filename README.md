@@ -37,8 +37,6 @@
 
 ![Ana ekran](gorsel/panel.png)
 
-<p align="center"><sub>Görsellerdeki değerler örnektir.</sub></p>
-
 ### Oyunlar
 - **Hepsi tek kartta:** Steam, Epic, Xbox, Riot, EA, Ubisoft, Battle.net, Rockstar, GOG, Roblox ve Minecraft oyunlarını kendisi bulur, bulamadığını **Oyun ekle** ile eklersin
 - **Oyun başına yol:** doğrudan mı, WARP mı, sen seç. İstersen iki yolu ölçer, belirgin biçimde iyi olanı kendisi kullanır; senin seçtiğin oyuna karışmaz
@@ -204,8 +202,6 @@ Test bilgisayarımızda panel açıkken yaklaşık 120 MB, pencere arkadayken 35
 ## Destek
 
 Sorun bildirmek ya da öneride bulunmak için [Issues](https://github.com/tunahanlab/baglanti-paneli/issues/new/choose) bölümünü kullan. Panelin sürümünü ve ne yaptığında olduğunu yazman yeterli; ekran görüntüsünde kişisel bilgin varsa kapat.
-
-Bu depo programın tanıtım ve indirme sayfasıdır, kaynak kod burada yer almaz.
 
 ---
 
