@@ -10,7 +10,12 @@
 </p>
 
 <p align="center">
-  <a href="#neler-yapar">Özellikler</a> · <a href="#kurulum">Kurulum</a> · <a href="#güvenlik-ve-gizlilik">Güvenlik ve gizlilik</a> · <a href="#sık-sorulanlar">Sık sorulanlar</a> · <a href="#destek">Destek</a> · <a href="https://github.com/tunahanlab/baglanti-paneli/releases">Sürümler</a>
+  <a href="#neler-yapar"><img src="gorsel/dugme/ozellikler.svg" height="38" alt="Özellikler"></a>&nbsp;
+  <a href="#kurulum"><img src="gorsel/dugme/kurulum.svg" height="38" alt="Kurulum"></a>&nbsp;
+  <a href="#güvenlik-ve-gizlilik"><img src="gorsel/dugme/guvenlik.svg" height="38" alt="Güvenlik"></a>&nbsp;
+  <a href="#sık-sorulanlar"><img src="gorsel/dugme/sorular.svg" height="38" alt="Sorular"></a>&nbsp;
+  <a href="#destek"><img src="gorsel/dugme/destek.svg" height="38" alt="Destek"></a>&nbsp;
+  <a href="https://github.com/tunahanlab/baglanti-paneli/releases"><img src="gorsel/dugme/surumler.svg" height="38" alt="Sürümler"></a>
 </p>
 
 ---
