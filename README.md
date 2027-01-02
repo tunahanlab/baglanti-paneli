@@ -22,15 +22,10 @@
 
 ## Hangi sorunu çözer?
 
-| Durum | Panelin yaptığı |
-|---|---|
-| Oyunun ortasında ping fırlıyor | Pingi canlı izler. Yüksek kalırsa WARP sunucusunu yeniler, oyundayken bağlantını kesmemek için bekler |
-| "Sorun bende mi, internette mi?" | **Sorunu bul**'a bas: modem mi, internet mi, WARP mı, Discord mu, söyler |
-| WARP'ı her seferinde elle açıp kapatmak | WARP hep açık gelir, ondan neyin geçeceğini sen seçersin |
-| Bir uygulama WARP'la, öbürü onsuz iyi | Uygulama başına **WARP** ya da **Kendi internetim** seçersin |
-| "Klavyen duyuluyor", "mikrofonun cızırdıyor" diyorlar | Tuş sesini, cızırtıyı ve dip sesi azaltır. Discord, Zoom ve oyunlar temiz sesini duyar |
-| Yayındayken ekrana bildirim düşüyor | OBS açılınca yayın modu kendisi açılır, panelin bildirimleri ve oyun bilgilerin gizlenir |
-| Her yerde reklam | Bilinen reklam ve takip adreslerini bütün bilgisayarda engeller |
+<picture>
+  <source media="(max-width: 600px)" srcset="gorsel/kart/sorunlar-telefon.webp">
+  <img src="gorsel/kart/sorunlar.webp" width="100%" alt="Ping fırlayınca izler ve WARP sunucusunu yeniler; sorunun nerede olduğunu söyler; WARP hep açık gelir; uygulama başına yol seçilir; tuş sesini ve cızırtıyı azaltır; OBS açılınca yayın modu açılır; reklam adreslerini engeller">
+</picture>
 
 ## Neler yapar
 
@@ -183,13 +178,10 @@ Söz veremeyiz, kimse veremez: ping, internet sağlayıcına ve oyunun sunucusun
 
 Yöntemleri farklı. GoodbyeDPI açık kaynaklı, tek işe odaklı bir araçtır: ağ paketlerini kendi bilgisayarında düzenler, trafiği bir tünelden geçirmez. Bağlantı Paneli ise Cloudflare'ın WARP uygulamasını yönetir, trafiğin Cloudflare'a kadar şifreli gider.
 
-| | GoodbyeDPI | Bağlantı Paneli |
-|---|---|---|
-| Yöntem | Paketleri bilgisayarda düzenler | WARP ile şifreli tünel |
-| Arayüz | Komut satırı | Düğmeli pencere |
-| Uygulama açılınca kendiliğinden bağlanma | Yok | Var |
-| Canlı ping ve sorun bulma | Yok | Var |
-| Güvenlik, ses, yayın modu | Yok | Var |
+<picture>
+  <source media="(max-width: 600px)" srcset="gorsel/kart/karsilastirma-telefon.webp">
+  <img src="gorsel/kart/karsilastirma.webp" width="100%" alt="GoodbyeDPI paketleri bilgisayarda düzenler ve komut satırıyla çalışır. Bağlantı Paneli WARP ile şifreli tünel kurar, düğmeli penceresi, kendiliğinden bağlanma, canlı ping, güvenlik, ses ve yayın modu vardır.">
+</picture>
 
 Yalnızca küçük, tek işlik bir araç arıyorsan o da iyi bir seçenek. İkisini aynı anda çalıştırma, birbirini etkileyebilir.
 </details>
