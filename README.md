@@ -1,17 +1,8 @@
 <p align="center"><a href="https://github.com/tunahanlab/baglanti-paneli/releases/latest/download/BaglantiPaneli-Kurulum.exe"><img src="gorsel/kapak.jpg" alt="Bağlantı Paneli: bağlantını, güvenliğini ve sesini tek pencereden yönet"></a></p>
 
-<h1 align="center">Bağlantı Paneli</h1>
-
 <p align="center">
-  İnternet bağlantını, oyunlarını, güvenliğini ve sesini tek pencereden yöneten ücretsiz Windows programı.<br>
-  Hesap yok, reklam yok, takip yok.
-</p>
-
-<p align="center">
-  <a href="https://github.com/tunahanlab/baglanti-paneli/releases/latest"><img src="https://img.shields.io/github/v/release/tunahanlab/baglanti-paneli?style=flat-square&label=s%C3%BCr%C3%BCm&color=0A84FF" alt="Son sürüm"></a>
-  <img src="https://img.shields.io/badge/Windows-10_ve_11-2b2d33?style=flat-square" alt="Windows 10 ve 11">
-  <img src="https://img.shields.io/badge/dil-Türkçe-2b2d33?style=flat-square" alt="Dil: Türkçe">
-  <img src="https://img.shields.io/badge/fiyat-ücretsiz-2b2d33?style=flat-square" alt="Ücretsiz">
+  <b>İnternet bağlantını, oyunlarını, güvenliğini ve sesini tek pencereden yönetir.</b><br>
+  Ücretsiz. Hesap yok, reklam yok, takip yok.
 </p>
 
 <p align="center">
@@ -37,17 +28,6 @@
 | Her yerde reklam | Bilinen reklam ve takip adreslerini bütün bilgisayarda engeller |
 
 ## Neler yapar
-
-| Bölüm | Kısaca |
-|---|---|
-| [Ana ekran](#ana-ekran) | Kartlarını kendin dizersin, uygulamalarının hangi yoldan gittiğini görürsün |
-| [Oyunlar](#oyunlar) | Oyunlarını bulur, her birine ayrı bağlantı yolu seçtirir |
-| [Ping ve bağlantı](#ping-ve-bağlantı) | Pingi canlı izler, WARP'ı kurar ve yönetir, sorunun yerini bulur |
-| [Güvenlik](#güvenlik) | Virüs taraması, bağlantı ve dosya kontrolü, zararlı site engeli |
-| [Ses](#ses) | Mikrofonu temizler, mikrofon ve kulaklık sesini ayarlar |
-| [Yayıncılar ve OBS](#yayıncılar-ve-obs) | Yayında bildirimleri susturur, bilgilerini gizler |
-| [Performans](#performans) | Ekran kartı, disk, RAM ve işlemci denetimi |
-| [Ölçümler](#ölçümler) | Hız testi, son 24 saat ve haftalık özet |
 
 ### Ana ekran
 - **Kartları sen seçersin:** "Ana ekranı düzenle" ile sürükleyip yerini değiştir, istemediğini çıkar, yenisini ekle
@@ -172,11 +152,7 @@ Discord bağlantısı için bir program, ping için başka biri, mikrofon için 
 
 ## Kurulum
 
-| Gereken | |
-|---|---|
-| İşletim sistemi | Windows 10 ya da 11, 64 bit |
-| Bağlantı özellikleri | Cloudflare WARP; yoksa panel kurmayı teklif eder |
-| Ses özellikleri | Bir kısmı için VB-CABLE ve Equalizer APO; panel sorup kurar |
+Windows 10 ya da 11 (64 bit) gerekir.
 
 1. [BaglantiPaneli-Kurulum.exe](https://github.com/tunahanlab/baglanti-paneli/releases/latest/download/BaglantiPaneli-Kurulum.exe) dosyasını indir ve aç.
 2. WARP kurulu değilse panel kurmayı teklif eder.
